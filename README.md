@@ -11,17 +11,17 @@ The list below is kept in sync with a GitHub star list by a
 _23 projects, mirrored from the [VR-mods](https://github.com/stars/dbudyak/lists/vr-mods) star list._
 
 - [CircuitLord/CircuitLordVRModInstaller](https://github.com/CircuitLord/CircuitLordVRModInstaller) — One-click installer for Big Walk VR and Titanfall 2 VR ⭐ 1.7k
-- [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port) ⭐ 842
-- [emmericp/D2R-3D](https://github.com/emmericp/D2R-3D) — Play Diablo II: Resurrected in 3D. ⭐ 405
+- [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port) ⭐ 852
+- [emmericp/D2R-3D](https://github.com/emmericp/D2R-3D) — Play Diablo II: Resurrected in 3D. ⭐ 406
 - [tig3rmast3r/OFXR-Bridge](https://github.com/tig3rmast3r/OFXR-Bridge) — Frame generation for VR using Optical Flow ⭐ 356
-- [bigmak94/AstroQuest](https://github.com/bigmak94/AstroQuest) — ASTRO BOT Rescue Mission (PS4, PlayStation VR) in virtual reality on Meta Quest 3: on the headset alone, or from a Windows PC through Virtual Desktop or SteamVR. A PS4 emulator (shadPS4) with the PlayStation VR it needs. Bring your own copy of the game. ⭐ 338
+- [bigmak94/AstroQuest](https://github.com/bigmak94/AstroQuest) — ASTRO BOT Rescue Mission (PS4, PlayStation VR) in virtual reality on Meta Quest 3: on the headset alone, or from a Windows PC through Virtual Desktop or SteamVR. A PS4 emulator (shadPS4) with the PlayStation VR it needs. Bring your own copy of the game. ⭐ 339
 - [Android-XR-Bridge/AXRB](https://github.com/Android-XR-Bridge/AXRB) — Compatibility layer to run Android OpenXR apps on Windows ⭐ 308
-- [IlyaMez/SpidyVR](https://github.com/IlyaMez/SpidyVR) ⭐ 293
-- [CactusVRStudios/KHARVOX](https://github.com/CactusVRStudios/KHARVOX) — A DOOM (2016) VR conversion mod ⭐ 222
+- [IlyaMez/SpidyVR](https://github.com/IlyaMez/SpidyVR) ⭐ 295
+- [CactusVRStudios/KHARVOX](https://github.com/CactusVRStudios/KHARVOX) — A DOOM (2016) VR conversion mod ⭐ 223
 - [brandonmousseau/vhvr-mod](https://github.com/brandonmousseau/vhvr-mod) — Adds VR support to the PC game Valheim ⭐ 212
 - [ClarkCheekyKent/CheekyFoveatedDLSS](https://github.com/ClarkCheekyKent/CheekyFoveatedDLSS) ⭐ 209
 - [jplakon/CallOfDuty4_VR](https://github.com/jplakon/CallOfDuty4_VR) — Call of Duty 4 VR! ⭐ 203
-- [Disonomouss/RDRVR](https://github.com/Disonomouss/RDRVR) — Red Dead Redemption VR Mod ⭐ 124
+- [Disonomouss/RDRVR](https://github.com/Disonomouss/RDRVR) — Red Dead Redemption VR Mod ⭐ 125
 - [VR-Stereo-Hub/Dishonored-VR](https://github.com/VR-Stereo-Hub/Dishonored-VR) — Dishonored VR Port ⭐ 120
 - [bldbrne-vr/bldbrne-vr](https://github.com/bldbrne-vr/bldbrne-vr) — Unofficial VR mod for Bloodborne ⭐ 92
 - [df4l/FNVVR](https://github.com/df4l/FNVVR) — Fallout: New Vegas VR mod based on DXVK ⭐ 70
