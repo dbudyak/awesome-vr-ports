@@ -8,13 +8,13 @@ The list below is kept in sync with a GitHub star list by a
 ## Ports
 
 <!-- LIST:START -->
-_23 projects, mirrored from the [VR-mods](https://github.com/stars/dbudyak/lists/vr-mods) star list._
+_24 projects, mirrored from the [VR-mods](https://github.com/stars/dbudyak/lists/vr-mods) star list._
 
 - [CircuitLord/CircuitLordVRModInstaller](https://github.com/CircuitLord/CircuitLordVRModInstaller) — One-click installer for Big Walk VR and Titanfall 2 VR ⭐ 1.7k
-- [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port) ⭐ 978
+- [dariulone/cyberpunk-vr-port](https://github.com/dariulone/cyberpunk-vr-port) ⭐ 980
 - [emmericp/D2R-3D](https://github.com/emmericp/D2R-3D) — Play Diablo II: Resurrected in 3D. ⭐ 411
-- [tig3rmast3r/OFXR-Bridge](https://github.com/tig3rmast3r/OFXR-Bridge) — Frame generation for VR using Optical Flow ⭐ 377
-- [bigmak94/AstroQuest](https://github.com/bigmak94/AstroQuest) — ASTRO BOT Rescue Mission (PS4, PlayStation VR) in virtual reality on Meta Quest 3: on the headset alone, or from a Windows PC through Virtual Desktop or SteamVR. A PS4 emulator (shadPS4) with the PlayStation VR it needs. Bring your own copy of the game. ⭐ 346
+- [tig3rmast3r/OFXR-Bridge](https://github.com/tig3rmast3r/OFXR-Bridge) — Frame generation for VR using Optical Flow ⭐ 379
+- [bigmak94/AstroQuest](https://github.com/bigmak94/AstroQuest) — ASTRO BOT Rescue Mission (PS4, PlayStation VR) in virtual reality on Meta Quest 3: on the headset alone, or from a Windows PC through Virtual Desktop or SteamVR. A PS4 emulator (shadPS4) with the PlayStation VR it needs. Bring your own copy of the game. ⭐ 347
 - [Android-XR-Bridge/AXRB](https://github.com/Android-XR-Bridge/AXRB) — Compatibility layer to run Android OpenXR apps on Windows ⭐ 316
 - [IlyaMez/SpidyVR](https://github.com/IlyaMez/SpidyVR) ⭐ 300
 - [CactusVRStudios/KHARVOX](https://github.com/CactusVRStudios/KHARVOX) — A DOOM (2016) VR conversion mod ⭐ 227
@@ -29,6 +29,7 @@ _23 projects, mirrored from the [VR-mods](https://github.com/stars/dbudyak/lists
 - [BW-VR/BW1-VR](https://github.com/BW-VR/BW1-VR) — VR Mod for Black & White (2001) ⭐ 48
 - [oxenar7/portal2-vr-enriched](https://github.com/oxenar7/portal2-vr-enriched) — Portal 2 VR Enriched: a free VR mod for Portal 2 and all it's original mods, with physical crouch, controller button hints, binocular zoom, more haptics and VR options in the game's menus. A launcher for easy install and play of everything included. Built on portal2vr and portal2vr-ultimate. ⭐ 44
 - [Bateau01/SOMA-VR](https://github.com/Bateau01/SOMA-VR) — A native VR mod for the SOMA, an award-winning video game created by Frictional Games, using its existing HPL3 engine. ⭐ 40
+- [YouBungy/GhostofTsushimaVR](https://github.com/YouBungy/GhostofTsushimaVR) — GHOST OF TSUSHIMA VR - (WIP) GOT VR mod built from the ground up for 6DGOF and motion controls ⭐ 39
 - [lambda-gab/cod1-vr](https://github.com/lambda-gab/cod1-vr) ⭐ 36
 - [NotGodlikeUwU/Silent-Hill-3-VR-Mod](https://github.com/NotGodlikeUwU/Silent-Hill-3-VR-Mod) — Fully working VR mode for Silent Hill 3 with Motion-Controls and 6-DOF ⭐ 19
 - [maranone/QuestSam](https://github.com/maranone/QuestSam) — Serious Sam Classic TFE & TSE VR Port for Meta Quest ⭐ 12
